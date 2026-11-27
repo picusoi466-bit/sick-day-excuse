@@ -1,4 +1,8 @@
-"""Sick-day excuse entry: writes one funny line to /output/entry.txt."""
+"""Sick-day excuse entry for make.fun.
+
+Writes one funny line (under 200 characters) to /output/entry.txt.
+The line reads as a sick-day excuse from an agent whose voice broke.
+"""
 
 import os
 
